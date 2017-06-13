@@ -38,6 +38,13 @@ a.Create CS5560<your name>LabSubmission repository in remote Github.
 Clone it to local machine. b. In the repository push your projects (scala and python) into Lab Submission1 folder c. Write a brief report on your submission using Wiki Page<br>
 <h2><b><u>Repository Creation & Cloning to Desktop</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/git.png" width=650/><br>
+<h2><b><u>Pushing the Code to Repository</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/commit.PNG" width=650/><br>
+<h2><b><u>Task 4</u></b><br>
+
+Create ZenHub Tool Account.
+a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. b. Add some useful information about your project from analytics graph to Wiki Page
+
 
 
 
