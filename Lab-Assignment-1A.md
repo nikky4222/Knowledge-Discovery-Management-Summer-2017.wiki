@@ -28,6 +28,21 @@ Below are the screenshots of adding two libraries to python interpreter.<br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/numpy.PNG" width=650/><br>
 <h2><b><u>slearn Library</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/sklearn.png" width=650/><br>
+<h2><b><u>Python Program Using Iris Dataset</u></b><br><br>
+
+Based on the added libraries to the python interpreter a small program is written using sklearn to load the dataset and numpy to store the dataset and process for further operations.<br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/python%20prog.png" width=650/><br>
+<h2><b><u>Task 3</u></b><br>
+
+a.Create CS5560<your name>LabSubmission repository in remote Github.
+Clone it to local machine. b. In the repository push your projects (scala and python) into Lab Submission1 folder c. Write a brief report on your submission using Wiki Page<br>
+<h2><b><u>Repository Creation & Cloning to Desktop</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/git.png" width=650/><br>
+
+
+
+
+
 
 
 
