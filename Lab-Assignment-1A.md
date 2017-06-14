@@ -52,7 +52,7 @@ Each Milestone is created with Start Date and End Date.
 Under each Milestone 5 tasks are created.
 Each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed.
 Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.<br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/milestones.png"  width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/board.png"  width=650/><br><br>
 <h2><b><u>Issues</u></b><br>
 
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1A-Github-Zenhub-Scala%20-%20Python%20Project%20Creation/Documentation/issues.png" width=650/><br>
