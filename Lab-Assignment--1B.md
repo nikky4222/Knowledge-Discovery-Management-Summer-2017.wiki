@@ -59,9 +59,11 @@ The below program reads an input dataset and performs POS,NER,Coreferencing,Lemm
 
 Create a simple question answering system as an extension of the dataset and tasks done in 2.<br>
 <h3><b><u>Comaparing thr Dataset With NER</u></b><br><br>
+
 The given dataset is compared with NER and based on the category they are saved in a string array.<br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Create a simple question answering system as an extension of the dataset and tasks done in (2-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/compareperson%2Cmisc.PNG" width=650/><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/compareperson%2Cmisc.PNG" width=650/><br>
 <h3><b><u>Performing POS on Questions</u></b><br>
+
 Parts Of Speech is performed on the questions and they are stored as string.<br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/posques1.PNG" width=650/><br>
 <h3><b><u>Comapring the POS and NER and Answerinhg</u></b><br>
