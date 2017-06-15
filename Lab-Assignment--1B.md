@@ -54,7 +54,7 @@ The below program reads an input dataset and performs POS,NER,Coreferencing,Lemm
 <h3><b><u>Sentiment Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/senout1.PNG" width=650/><br><br>
 <h3><b><u>Sentiment Class Output</u></b><br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/senout2.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/senout2.PNG" width=650/><br><br>
 <h2><b><u>Task3</u></b><br><br>
 
 Create a simple question answering system as an extension of the dataset and tasks done in 2.<br>
