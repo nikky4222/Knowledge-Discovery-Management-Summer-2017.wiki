@@ -46,6 +46,17 @@ The below program reads an input dataset and performs POS,NER,Coreferencing,Lemm
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/dependency%20tree.PNG" width="650"/><br>
 <h3><b><u>Coreferencing Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/coreferencing.PNG" width="650"/><br>
+<h3><b><u>Program that performs Sentiment Analysis</u></b><br>
+<h3><b><u>Parsing the Input</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/sentiment%20parsing.PNG" width="650"/><br>
+<h3><b><u>Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/performing%20sentiment.PNG" width=650/><br>
+<h3><b><u>Sentiment Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/senout1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/senout2.png" width=650/><br><br>
+
+
+
 
 
 
