@@ -26,7 +26,13 @@ The below java class take the textile from scala class,performs lemmatization,an
 The below scala class read the data set,pass the input to the java class,take the returned lemmatized words and performs group by starting letter using map function.<br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP-Group%20By%20Starting%20Letters/Documentation/groupby2.PNG" width=650/><br>
 <h3><b><u>Output</u></b><br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP-Group%20By%20Starting%20Letters/Documentation/output.PNG" width=650/>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP-Group%20By%20Starting%20Letters/Documentation/output.PNG" width=650/><br>
+<h2><b><u>Task3</u></b><br><br>
+
+Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.<br>
+
+
+
 
 
 
