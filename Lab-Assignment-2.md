@@ -37,10 +37,12 @@ Create a simple question answering system as an extension of the dataset and tas
 The given class takes the input performs NER as map and passes to the java functions which performs comparsion and stores 
 save as lists.<br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/scal12class.PNG" width=650/>
-<h2><b><u>Transformations Used</u></b><br><br>
+<h3><b><u>Transformations Used</u></b><br><br>
+
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/transformations.PNG" width=650/>
-<h2><b><u>Actions Used</u></b><br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/actions.png" width=650/>
+<h3><b><u>Actions Used</u></b><br><br>
+
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/actions.png" width=650/><br>
 The given dataset is compared with NER and based on the category they are saved in a string array.<br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab1-%20Project%20Management%20-%20CoreNLP%20-Natural%20Language%20Processing/Lab1B-NLP%20with%20Dataset-Question-%20Answering/Documentation/compareperson%2Cmisc.PNG" width=650/><br>
 <h3><b><u>Performing POS on Questions</u></b><br>
