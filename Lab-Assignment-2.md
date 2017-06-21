@@ -3,7 +3,14 @@
 <b>Class id:</b>11<br>
 <b>Name:</b>Lakshmi Nikitha Kona<br><hr>
 <h2><b><u>Task 1</u></b><br>
+<h3><b><u>Map vs FlatMap</u></b><br>
 
+<b>map(func)</b>  Return a new distributed dataset formed by passing each element of the source through a function func.<br>
+<b>flatMap(func)</b>  Similar to map, but each input item can be mapped to 0 or more output items (so func should return a Seq rather than a single item).<br>
+<b>The transformation function:</b>  map: One element in -> one element out. flatMap: One element in -> 0 or more elements out (a collection).<br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/map.PNG" width=650/><br>
+<h3><b><u>Flow Diagram For Map Reduce & Froup By Starting Letter</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab2-Spark%20Actions%20-%20Transformations%20Using%20NLP/Spark%20NLP%20Question%20Answeing/Documentation/mapreduce.PNG" width=650/><br>
 Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.<br>
 <h3><b><u>Input</u></b><br>
 
