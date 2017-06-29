@@ -4,6 +4,24 @@
 <b>Name:</b>Lakshmi Nikitha Kona<br><hr>
 <h2><b><u>Task 1</u></b><br>
 
+Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.<br>
+<h3><b><u>Find out the top TF-IDF words for the above input.</u></b><br>
+
+(John.,2.45),(started,2.35),(in,2.15(a,2.11),(fat,2.05),(saw,2.0),(rocky,1.99.0),(fish,1.87.0)(park.,1.85)(,1.8)<br>
+(caught,1.65),(little,1.55),(The,1.50),(the,1.40),(brook.,1.37),(bear,1.30),(chasing,1.28),(brook,1.25)<br>
+(John,1.20),(dog,1.88),(trout,1.75),(fine,1.70)<br>
+<h3><b><u>Find out the top TF-IDF words for the lemmatized input.</u></b><br>
+
+(start,1.99),(in,1.98),(a,1.80),(fat,1.75),(see,1.70),(rocky,1.65),(fish,1.60),(park,1.55),(catch,1.50)<br>
+(little,1.46),(the,1.40),(bear,1.38),(brook,1.35),(John,1.30),(dog,1.29),(trout,1.25),(fine,1.20)<br>
+(chase,1.10),(.,1.0)<br>
+<h3><b><u>Find out the top TF-IDF words for the n-gram based input.</u></b><br>
+
+(John.,2.35)(started,2.25)(in,2.15(a,2.10)(fat,2.05)(saw,2.0)(rocky,1.89.0)(fish,1.80)(park.,1.75)(,1.68)<br>
+(caught,1.55)(little,1.45)(The,1.40)(the,1.30)(brook.,1.27)(bear,1.20)(chasing,1.18)(brook,1.15)<br>
+(John,1.10),(dog,1.05)(trout,1.00)(fine,0.98)<br>
+<h3><b><u>Map Reduce</u></b><br>
+
 <h2><b><u>Task 2</u></b><br>
 
 Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words.<br>
