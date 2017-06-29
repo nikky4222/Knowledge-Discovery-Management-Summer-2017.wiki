@@ -21,8 +21,9 @@ Generate the output (changes or transformations in the data) manually when the f
 (caught,1.55)(little,1.45)(The,1.40)(the,1.30)(brook.,1.27)(bear,1.20)(chasing,1.18)(brook,1.15)<br>
 (John,1.10),(dog,1.05)(trout,1.00)(fine,0.98)<br>
 <h3><b><u>Map Reduce</u></b><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab3-TFIDF-NGRAM-W2VEC/Documentation/IMG_2498.JPG" height=600 width=400/><br>
-
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab3-TFIDF-NGRAM-W2VEC/Documentation/IMG_2498.JPG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab3-TFIDF-NGRAM-W2VEC/Documentation/IMG_2499.JPG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab3-TFIDF-NGRAM-W2VEC/Documentation/IMG_2500.JPG" width=650/><br><br>
 <h2><b><u>Task 2</u></b><br>
 
 Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words.<br>
