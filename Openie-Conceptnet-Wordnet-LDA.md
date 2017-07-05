@@ -81,9 +81,11 @@ In the given program the LDA is performed on the given dataset by firstly perfor
 <h3><b><u>LDA Program Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/ldatfidfout.PNG" width=650/><br>
 <h3><b><u>Comparing Results</u></b><br><br>
+
 The observations made by me based on the different combinations of LDA is while performing LDA with dataset,by performing lemmatization,and stop word detection we performed TF instead of TFIDF hence as a results some of the categories in a given topic are scattered in different groups.Its similar to kmeans clustering where  based on the k size and the number of iterations we get better results where similar elements are there in each group.While performing LDA with TFIDF we see better results.<br>
 <h2><b><u>Task 2</u></b><br>
-<h3><b><u>Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. </u></b><br>
+
+Create a simple question answering system as an extension of the dataset.
 <h2><b><u>Question-1-Using ConceptNet</u></b><br>
 
 Based on the user input both the object and relationship are taken and output is generated
@@ -92,7 +94,7 @@ Based on the user input both the object and relationship are taken and output is
 <h2><b><u>Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/conceptans1.PNG" width=650/><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/conceptans2.PNG" width=650/><br>
-<h2><b><u>Question-1-Using Wordnet</u></b><br>
+<h2><b><u>Question-2-Using Wordnet</u></b><br>
 
 The user is prompted to enter the synonym he wants to know and the corresponding output is generated.<br>
 <h2><b><u>Program</u></b><br><br>
