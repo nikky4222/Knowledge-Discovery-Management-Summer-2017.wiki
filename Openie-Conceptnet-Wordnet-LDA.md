@@ -86,22 +86,31 @@ The observations made by me based on the different combinations of LDA is while 
 <h2><b><u>Task 2</u></b><br>
 
 Create a simple question answering system as an extension of the dataset.
-<h2><b><u>Question-1-Using ConceptNet</u></b><br>
+<h3><b><u>Question-1-Using ConceptNet</u></b><br>
 
 Based on the user input both the object and relationship are taken and output is generated
-<h2><b><u>Program</u></b><br><br>
+<h3><b><u>Program</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/QA%20conceptnet.PNG" width=650/>
-<h2><b><u>Output</u></b><br><br>
+<h3><b><u>Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/conceptans1.PNG" width=650/><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/conceptans2.PNG" width=650/><br>
-<h2><b><u>Question-2-Using Wordnet</u></b><br>
+<h3><b><u>Question-2-Using Wordnet</u></b><br>
 
 The user is prompted to enter the synonym he wants to know and the corresponding output is generated.<br>
-<h2><b><u>Program</u></b><br><br>
+<h3><b><u>Program</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/QA%20wordnet.PNG" width=650/><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/QA%20wordnet1.1.PNG" width=650/><br>
-<h2><b><u>Output</u></b><br><br>
+<h3><b><u>Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/qawordnetans.PNG" width=650/><br>
+<h2><b><u>Question-3-Using Openie</u></b><br>
+
+In the given program the triplets are extgracted and output is generated.<br>
+<h3><b><u>Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/openie%20question.PNG" width=650/><br>
+<h3><b><u>Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/openqaans.PNG" width=650/>
+
+
 
 
 
