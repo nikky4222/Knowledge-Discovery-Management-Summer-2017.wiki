@@ -43,6 +43,54 @@ In the given program a word is given and the corresponding synonyms are given as
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/wordnet.PNG" width="650"/><br>
 <h3><b><u>Wordnet Output</u></b><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/wordnetop1.PNG" width="650"/><br>
+<h3><b><u>Group the Data into LDA in below given pipeline and compare results</u></b><br>
+
+<h3><b><u>What is LDA?</u></b><br>
+
+In natural language processing, latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.<br>
+<h3><b><u>LDA=>TF</u></b><br>
+
+In the given program the LDA is performed on the given dataset.<br>
+<h3><b><u>LDA Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-tf1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-tf2.PNG" width=650/><br>
+<h3><b><u>LDA Program Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda_tf%20output.PNG" width=650/><br>
+<h3><b><u>LDA=>NLP</u></b><br>
+
+In the given program the LDA is performed on the given dataset after performing the Lemmatization using NLP core operations.<br>
+<h3><b><u>LDA Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-nlp1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-nlp2.PNG" width=650/><br>
+<h3><b><u>LDA Program Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda_nlp_output.PNG" width=650/><br>
+<h3><b><u>LDA=>NLP=>Stopword</u></b><br>
+
+In the given program the LDA is performed on the given dataset by firstly performing the lemmatization using NLP,then stop words detection and then performing tf.<br>
+<h3><b><u>LDA Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-nlp-stop1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda-nlp-stop2.PNG" width=650/><br>
+<h3><b><u>LDA Program Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/lda_nlp_stop_output.PNG" width=650/><br>
+<h3><b><u>LDA=>NLP=>Stopword=>LDA</u></b><br>
+
+In the given program the LDA is performed on the given dataset by firstly performing the lemmatization using NLP,then stop words detection and then performing tfidf.<br>
+<h3><b><u>LDA Program</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/ldatfidf1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/ldatfidf2.PNG" width=650/><br>
+<h3><b><u>LDA Program Output</u></b><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab%204-Openie-ConceptNet-WordNet-LDA/Documentation/ldatfidfout.PNG" width=650/><br>
+
+
+
+
+
+
+
+
+
+
+
 
 
 
