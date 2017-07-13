@@ -71,7 +71,7 @@ Here we are choosing our dataset, on that we are calculating term frequency and 
 <h3><b>Take Home Question</b><br></h3>
 <h3><b>a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled) Questions into one of the following 7 categories:1)Business&Finance2)Computers&Internet3)Entertainment&Music4)Family&Relationships5)Education&Reference6)Health7)Science&Mathematics</b><br></h3>
 <h3><b>a)Choose your dataset</b><br></h3>
-The news dataset has been chosen for this assignment.<br>
+The Education and Reference yahoo dataset is choosen.<br>
 <h3><b>b)Conduct  and compare K-Means vs LDA</b><br></h3>
 <h3><b>K-Means:</b><br></h3>
 k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.<br>
