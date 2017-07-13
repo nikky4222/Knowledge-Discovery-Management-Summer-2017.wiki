@@ -135,6 +135,7 @@ Here we are choosing our dataset, on that we are calculating term frequency and 
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab5-Kmeans-RandomForest-Decision%20Tree-NaiveBayes/Documentation/compare.PNG " width=650/><br>
 <h2><b>Task 2-QA System</b><br></h3><br>
 <h2><b>Question 1</b><br></h3><br>
+
 We have used kmeans algorithm to group similar elements together and we integrated with ngram approach to get the full name of the person.<br>
 <h2><b>Program</b><br></h3><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab5-Kmeans-RandomForest-Decision%20Tree-NaiveBayes/Documentation/question1.PNG" width=650/><br>
@@ -142,6 +143,7 @@ We have used kmeans algorithm to group similar elements together and we integrat
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab5-Kmeans-RandomForest-Decision%20Tree-NaiveBayes/Documentation/ans1.PNG" width=650/><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab5-Kmeans-RandomForest-Decision%20Tree-NaiveBayes/Documentation/ans1.1.PNG" width=650/><br>
 <h2><b>Question 2</b><br></h3><br>
+
 In the given dataset clustering is performed and based on the question clustering results are performed.<br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab5-Kmeans-RandomForest-Decision%20Tree-NaiveBayes/Documentation/quest2.PNG" width=650/><br>
 <h2><b>Output</b><br></h3><br><br>
