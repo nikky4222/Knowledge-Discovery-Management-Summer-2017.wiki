@@ -44,6 +44,10 @@ Spark SQL is a Spark module for structured data processing. Unlike the basic Spa
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/que3.PNG" width=650/><br>
 <h3><b><u>Query 4</u></b><br></h3><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/que4.PNG" width=650/><br>
+<h2><b><u>Task 2</u></b><br></h2><br>
+Design your own ontology (classes, hierarchy, object and data properties) based one of categories from 
+<h3><b><u>Own Dataset</u></b><br></h><br>
+
 
 
 
