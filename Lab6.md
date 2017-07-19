@@ -46,7 +46,52 @@ Spark SQL is a Spark module for structured data processing. Unlike the basic Spa
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/que4.PNG" width=650/><br>
 <h2><b><u>Task 2</u></b><br></h2><br>
 Design your own ontology (classes, hierarchy, object and data properties) based one of categories from 
-<h3><b><u>Own Dataset</u></b><br></h><br>
+<h3><b><u>WikiRef Dataset</u></b><br></h><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/dataset.PNG" width=650/><br>
+<h3><b><u>Triplet Extraction</u></b><br></h><br>
+
+The above program is sent to OpenIE and triplets are extracted.Based on the triplet extarction the classes,the subclasses and relationships are identified.<br>
+<h3><b><u>Program</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/tripletprogram.PNG" width=650/><br>
+<h3><b><u>Output</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/tripketop.PNG" width=650/><br>
+<h3><b><u>Ontology Program</u></b><br></h><br>
+
+The below program takes the classes,subclasses,relationships from the textfile and the owl file is created.<br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/ont%20program.PNG" width=650/><br>
+<h3><b><u>Succesful Program Execution</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/intfinal.JPG" width=650/>
+<h3><b><u>Classes</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/n1.JPG" width=650/><br><br>
+<h3><b><u>Object Properties</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/n2.JPG" width=650/><br>
+<h3><b><u>Query1</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q1.JPG" width=650/><br> 
+<h3><b><u>Query2</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q3.JPG" width=650/><br>
+ <h3><b><u>Query3</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q5.JPG" width=650/><br> 
+<h3><b><u>Query4</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q8.JPG" width=650/><br> 
+<h3><b><u>Query5</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q9.JPG" width=650/><br> 
+<h3><b><u>Ontology Representation</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/ontt.PNG" width=650/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
