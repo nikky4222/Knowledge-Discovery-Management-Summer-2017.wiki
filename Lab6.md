@@ -77,6 +77,26 @@ The below program takes the classes,subclasses,relationships from the textfile a
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments/q9.JPG" width=650/><br> 
 <h3><b><u>Ontology Representation</u></b><br></h><br><br>
 <img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/ontt.PNG" width=650/>
+<h3><b><u>Yahoo Dataset</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/yahoodata.PNG" width=650/><br>
+<h3><b><u>Yahoo Triplet</u></b><br></h><br>
+
+Based on the above program triplets are generated via openie.<br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/yahootrip.PNG" width=650/><br>
+<h3><b><u>Query 1</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments%20(3)/y1.JPG" width=650/><br>
+<h3><b><u>Query 2</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments%20(3)/y2.JPG" width=650/><br>
+<h3><b><u>Query 3</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments%20(3)/y3.JPG" width=650/><br>
+<h3><b><u>Query 4</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments%20(3)/y4.JPG" width=650/><br>
+<h3><b><u>Query 5</u></b><br></h><br><br>
+<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab6-KnowledgeGraph-Ontology/Documentation/attachments%20(3)/y5.JPG" width=650/><br>
+
+
+
+
 
 
 
